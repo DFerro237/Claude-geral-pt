@@ -4,7 +4,6 @@ Skills, um subagente e um `CLAUDE.md` global reutilizáveis para o [Claude Code]
 
 O fio condutor são entregáveis que citam as fontes, declaram as lacunas e se sustentam sozinhos.
 
-Esta é a versão original, em português, do repositório [Claude-geral](https://github.com/DFerro237/Claude-geral), que traz o mesmo conteúdo traduzido para o inglês.
 
 ## O que tem aqui
 

@@ -1,13 +1,7 @@
 ---
 name: retroalimentacao
 description: >-
-  Fecha a sessão com o bloco de Challenges: acha os atritos que custaram tempo e podem se repetir,
-  propõe onde cada aprendizado mora, com o texto pronto, aplica só o aprovado e registra em
-  ~/.claude/challenges.md. Acione ao encerrar sessão com retrabalho, erro não óbvio ou correção do
-  usuário, mesmo sem pedido, e quando ele disser "quais foram os challenges", "retroalimenta",
-  "registra esse aprendizado", "isso não pode acontecer de novo" ou "revisa o registro de
-  challenges". Não serve para o estado do projeto (status-projeto) nem para skill do zero
-  (skill-creator).
+  Fecha a sessão com o bloco de Challenges: atritos que custaram tempo e onde cada aprendizado deve morar, aplicado só com aprovação. Acione ao encerrar sessão com retrabalho ou correção do usuário, mesmo sem pedido, e em "quais foram os challenges", "registra esse aprendizado", "isso não pode acontecer de novo". Não serve para o estado do projeto (status-projeto).
 ---
 
 # Retroalimentação

@@ -1,15 +1,7 @@
 ---
 name: estrutura-de-projeto
 description: >-
-  Ensina e aplica a estrutura de pastas numeradas (00 a 06 e 99) para projeto complexo na pasta de
-  projetos do usuário (~/Projetos): cria projeto novo, importa a estrutura num projeto que cresceu,
-  organiza ciclos de trabalho recorrente (trimestre, mês, reunião), decide onde guardar template,
-  referência e base compartilhada, e encerra projeto movendo para ~/Projetos/_Arquivo. Acione quando
-  o usuário disser "cria um projeto novo", "importa a estrutura da pasta padrão", "organiza esse
-  projeto", "onde guardo isso", "começou o relatório do trimestre, como organizo", "esse template
-  serve para vários projetos" ou "esse projeto acabou, arquiva", mesmo sem citar a skill. Não serve
-  para trazer projeto de fora (migrar-projeto), para versão de arquivo (versoes-e-pastas) nem para o
-  STATUS.md (status-projeto).
+  Cria projeto em ~/Projetos com a estrutura de pastas numeradas, organiza projeto que cresceu ou ciclo recorrente, decide onde guardar material e arquiva projeto encerrado. Acione em "cria um projeto novo", "organiza esse projeto", "onde guardo isso", "esse projeto acabou". Não serve para versão de arquivo (versoes-e-pastas) nem para STATUS.md (status-projeto).
 ---
 
 # Estrutura de projeto
@@ -37,7 +29,7 @@ Quem adota a estrutura tem **todas** as pastas, sempre com o **mesmo número e o
 | `06.Outputs` | entregáveis, com versões (`versoes-e-pastas`) | não é fonte de tarefa nova sem confirmar vigência |
 | `99.Arquivo` | o que saiu de circulação por inteiro | histórico; não editar |
 
-Na raiz: `AGENTS.md` (regras do projeto, para qualquer IA), `CLAUDE.md` (começa com `@AGENTS.md` e só acrescenta o que é do Claude), `STATUS.md` (skill `status-projeto`), `.gitignore` com `work/`, e `git init`. Temporário e rascunho vão em `work/<ia>/<tarefa>`, nunca em pasta numerada.
+Na raiz: `AGENTS.md` (regras do projeto, para qualquer IA), `CLAUDE.md` (começa com `@AGENTS.md` e só acrescenta o que é do Claude), `STATUS.md` (skill `status-projeto`), e, só em projeto com código, `git init` e `.gitignore` com `work/`. Temporário e rascunho vão em `work/<ia>/<tarefa>`, nunca em pasta numerada.
 
 O texto de cada README está em `references/readmes.md`. Leia na hora de criar as pastas.
 
@@ -79,7 +71,7 @@ Nome do ciclo: `AAAA NT` para trimestre (`2026 3T`), `AAAA.MM` para mês ou reun
 
 1. Confirme que é complexo (ou que o usuário pediu a estrutura).
 2. Crie `~/Projetos/<nome>` com as pastas da tabela e um README em cada uma.
-3. Escreva o `AGENTS.md` com o objetivo do projeto e o que é específico dele (fontes, destino no drive, cliente); `CLAUDE.md` com `@AGENTS.md`; `STATUS.md` pela skill `status-projeto`; `.gitignore` com `work/`; `git init`.
+3. Escreva o `AGENTS.md` com o objetivo do projeto e o que é específico dele (fontes, destino no drive, cliente); `CLAUDE.md` com `@AGENTS.md`; `STATUS.md` pela skill `status-projeto`; só em projeto com código, `git init` e `.gitignore` com `work/`.
 4. Se o projeto é de um cliente com base própria, aponte no `AGENTS.md` e nos READMEs para a base, sem copiar.
 
 ### Importar a estrutura

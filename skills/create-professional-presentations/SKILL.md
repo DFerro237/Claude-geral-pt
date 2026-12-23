@@ -1,18 +1,12 @@
 ---
 name: create-professional-presentations
 description: >-
-  Cria, revisa ou edita deck no estilo relatório de consultoria (títulos-ação, texto estruturado,
-  exibits com fonte), com viés de finanças, para qualquer cliente. Acione quando o pedido disser
-  "monta um deck", "faz os slides", "apresentação para o conselho", "one-pager", "revisa o argumento
-  desse deck" ou "transforma essa análise em apresentação", mesmo sem a palavra PowerPoint. Junto com
-  a skill nativa pptx, que constrói e valida o arquivo. Deck de processo com skill própria (comitê,
-  relatório) usa as duas. Não serve para ata nem para o pente fino de padrão e digitação
-  (review-presentations).
+  Cria, revisa ou edita deck no estilo consultoria (títulos-ação, exibits com fonte), para qualquer cliente. Acione em "monta um deck", "faz os slides", "one-pager", "revisa o argumento do deck", mesmo sem a palavra PowerPoint. Use com a skill pptx e com a skill do processo ou da marca, se houver. Não serve para o pente fino de padrão (review-presentations).
 ---
 
 # Apresentações profissionais (estilo consultoria)
 
-Esta skill define o padrão editorial e de raciocínio das apresentações. As ferramentas, a geração do arquivo e o QA técnico ficam na skill nativa `pptx`. Carregue as duas: esta para *o que* dizer e como estruturar, a `pptx` para *como construir* o `.pptx` e validá-lo. Sumário executivo tem camada própria (`create-executive-summary`). Esta skill é neutra: marca, cor e layout de cliente ficam na skill de marca dele, carregada só quando o material for desse cliente.
+Esta skill define o padrão editorial e de raciocínio das apresentações. As ferramentas, a geração do arquivo e o QA técnico ficam na skill nativa `pptx`. Carregue as duas: esta para *o que* dizer e como estruturar, a `pptx` para *como construir* o `.pptx` e validá-lo. Sumário executivo tem camada própria: leia `../create-executive-summary/SKILL.md` (uso manual, não carrega sozinha). Esta skill é neutra: marca, cor e layout de cliente ficam na skill de marca dele, carregada só quando o material for desse cliente.
 
 O padrão-alvo é o **relatório de consultoria**: slides que sustentam uma decisão e funcionam sozinhos, com texto substancial e estruturado, não um deck minimalista de palavras soltas. Densidade não é defeito aqui; desorganização é.
 
@@ -54,9 +48,9 @@ O pedido explícito do usuário prevalece sobre esta skill: quantidade de slides
 
 ## Projetar
 
-Da lista "Avoid" da `pptx` valem os itens de acabamento: título na mesma posição entre slides do mesmo tipo, rótulos de gráfico uniformes, contraste, texto que não transborda, nada de linha sob o título nem faixa decorativa. Não valem a exigência de elemento visual em todo slide, a regra contra slide só de texto nem a paleta "bold" escolhida pelo tema: o slide de consultoria acomoda mais texto por unidade, e a cor vem do deck vigente ou da skill de marca. Os tamanhos de fonte também vêm do deck vigente ou da skill de marca, não da tabela de tipografia da `pptx`. Acrescente:
+Da lista "Avoid" da `pptx` valem os itens de acabamento: título na mesma posição entre slides do mesmo tipo, rótulos de gráfico uniformes, contraste, texto que não transborda, nada de linha sob o título nem faixa decorativa. Não valem a exigência de elemento visual em todo slide, a regra contra slide só de texto nem a paleta "bold": o slide de consultoria acomoda mais texto por unidade. Cor e tamanhos de fonte vêm do deck vigente ou da skill de marca, quando houver. Acrescente:
 
-- **Sem deck vigente, template ou marca do material, use o padrão neutro:** fundo branco, texto `#262626`, azul-marinho `#1F3864` como cor principal, azul `#2E74B5` de apoio, cinzas `#D9D9D9` e `#F2F2F2`, Calibri. Não improvise paleta pelo tema nem aproveite cor ou layout de deck de outro cliente: o leitor associa a cor à marca, e o material sai parecendo ser de quem não é.
+- **Sem deck vigente, template ou marca do material, não há paleta nem fonte padrão.** Escolha pelo assunto e pelo público, com sobriedade (contraste alto, uma cor principal, uma de apoio e cinzas), e diga na entrega o que escolheu. Não aproveite cor ou layout de deck de outro cliente, nem tom próximo da cor principal dele: o leitor associa a cor à marca, e o material sai parecendo ser de quem não é.
 - Um tom por função (texto, título, fio, fundo de card), reutilizado, sem variante próxima de uma cor já usada. Havendo template oficial, tire dele os valores exatos.
 - Um exibit ou foco dominante por slide, salvo quando a mensagem for uma comparação equilibrada.
 - Cartões, faixas e molduras só quando separam dimensões distintas, não como decoração.

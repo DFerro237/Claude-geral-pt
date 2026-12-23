@@ -1,13 +1,7 @@
 ---
 name: professional-spreadsheets
 description: >-
-  Cria, atualiza, revisa ou audita planilha e modelo financeiro (valuation, DCF, projeção, fluxo de
-  caixa, cap table, orçamento), preservando fórmulas, rastreabilidade, formatação e checks. Acione
-  quando o pedido disser "monta um modelo", "revisa essa planilha", "faz o valuation em Excel",
-  "atualiza a cap table", "confere as fórmulas" ou "joga esses números numa planilha", sempre que o
-  entregável for .xlsx. Junto com a skill nativa xlsx, que recalcula e checa erros. Não serve para
-  planilha com rotina própria de atualização (ver a skill dela) nem para slide
-  (create-professional-presentations).
+  Cria, atualiza ou audita planilha e modelo financeiro (valuation, DCF, projeção, cap table, orçamento), com fórmulas e checks. Acione em "monta um modelo", "revisa essa planilha", "confere as fórmulas" e sempre que o entregável for .xlsx. Use com a skill xlsx. Não serve para as masters das investidas (atualizacao-masters-investidas).
 ---
 
 # Planilhas profissionais

@@ -1,7 +1,7 @@
 {
   "CLAUDE.md": {
     "fonte": "CLAUDE.md",
-    "sha256": "abdac1a271f05d99f94c531f42554c784a2bf40b5576780877f95f483a049962"
+    "sha256": "143a0021319c4d026f531de18f8d6dfa682661c2f67d50f728a8131b2fe38762"
   },
   "agents/conferente-de-fatos.md": {
     "fonte": "agents\\conferente-de-fatos.md",
@@ -9,7 +9,7 @@
   },
   "skills/analytical-documents/SKILL.md": {
     "fonte": "skills\\analytical-documents\\SKILL.md",
-    "sha256": "c112cb096b339b99bc5af81ae650d9288a67624928e8e63399e4c55f215a7710"
+    "sha256": "5d3d0a0f39f8ce7125bdcbaa058f3c83c41f0121c0f138080aa471d840671add"
   },
   "skills/analytical-documents/references/construcao-docx.md": {
     "fonte": "skills\\analytical-documents\\references\\construcao-docx.md",
@@ -25,11 +25,11 @@
   },
   "skills/create-executive-summary/SKILL.md": {
     "fonte": "skills\\create-executive-summary\\SKILL.md",
-    "sha256": "6f76afda47563a85e181a2807525732e3970c56615c50598b24cb219da1306f5"
+    "sha256": "cc03931ee43431090a139308f985c706140493df590594faf4aadf75cd020715"
   },
   "skills/create-professional-presentations/SKILL.md": {
     "fonte": "skills\\create-professional-presentations\\SKILL.md",
-    "sha256": "d24fe773126b59072c5ca9b21f0b56133b93a2dc7d4074f3984ffe7b2ec909f0"
+    "sha256": "1dddeeed59d520e779dc2e1f78cc8d51ac2ed8df2f94ee7e41f045d4680678a9"
   },
   "skills/create-professional-presentations/scripts/checar.py": {
     "fonte": "skills\\create-professional-presentations\\scripts\\checar.py",
@@ -37,11 +37,11 @@
   },
   "skills/professional-spreadsheets/SKILL.md": {
     "fonte": "skills\\professional-spreadsheets\\SKILL.md",
-    "sha256": "4753e8c2c10550df09ce25a5b334821ac6bffddde90fef4c1c45357b245ed28c"
+    "sha256": "bd4b6ffb3ef352858151a2be0ad6fab1066d08db84859050c3ffe3ed8060a581"
   },
   "skills/review-presentations/SKILL.md": {
     "fonte": "skills\\review-presentations\\SKILL.md",
-    "sha256": "1be9cc3431797fa122663307b9ab780b33a7b2c44d292e351781dfe3ca3f9cbe"
+    "sha256": "b688a5bf04ffa09c818e9f3fb3bf674c300b7113c1037e6e5cbc359c0cb68c8c"
   },
   "skills/review-presentations/references/armadilhas.md": {
     "fonte": "skills\\review-presentations\\references\\armadilhas.md",
@@ -73,15 +73,15 @@
   },
   "skills/status-projeto/SKILL.md": {
     "fonte": "skills\\status-projeto\\SKILL.md",
-    "sha256": "6db318286320815ecbccc1178aa0e50bb21ea07bc15f76ea717adb05ddb87893"
+    "sha256": "9737957d3e7b52bce3718c3849ae08a590634e96a0a3f67da33ff4b0665b33cc"
   },
   "skills/retroalimentacao/SKILL.md": {
     "fonte": "skills\\retroalimentacao\\SKILL.md",
-    "sha256": "b4dc056371d04658e7d0791740b3b72f8dc7cbca845a1d5c671a6c81babc9dc5"
+    "sha256": "0458a5eef25e6e8a86b8adc432c46dc4c4d6c0af3a654a679dae1e8890337b81"
   },
   "skills/versoes-e-pastas/SKILL.md": {
     "fonte": "skills\\versoes-e-pastas\\SKILL.md",
-    "sha256": "ec712917de8fa400a72a9edfadc52624cef955c2ef7fdb341f472b1d0d3e3143"
+    "sha256": "565130df70f39c10c540af5782d97b8570c9d98918da4274d9787a3ca0ccaa33"
   },
   "skills/versoes-e-pastas/scripts/versoes.py": {
     "fonte": "skills\\versoes-e-pastas\\scripts\\versoes.py",
@@ -97,7 +97,7 @@
   },
   "skills/estrutura-de-projeto/SKILL.md": {
     "fonte": "skills\\estrutura-de-projeto\\SKILL.md",
-    "sha256": "bb03ac572acb02a2dd24d41390dbc9dd926b9e551d4f74a8d15c878d7e0b6833"
+    "sha256": "4e1fd79fc312e6b7efb6d38f17989c25d407b3ee54ec4dfadfe97ab8cadcde38"
   },
   "skills/estrutura-de-projeto/references/readmes.md": {
     "fonte": "skills\\estrutura-de-projeto\\references\\readmes.md",
@@ -105,6 +105,6 @@
   },
   "projetos-raiz/AGENTS.md": {
     "fonte": "..\\Projetos\\AGENTS.md",
-    "sha256": "bfd4b93617f5baa17d6faf5277368d68ac22d9459a83249a0f291e445b656f73"
+    "sha256": "bc0c2db06464a9cf6711110a8eb1a53d9001f992e3959f7ccc5279523d52875f"
   }
 }

@@ -8,6 +8,7 @@ description: >-
   que um deck novo precisar de slide de síntese. Carrega create-professional-presentations; a marca
   vem da skill de marca do cliente, quando houver. Não serve para o deck inteiro
   (create-professional-presentations).
+disable-model-invocation: true
 ---
 
 # Sumário executivo

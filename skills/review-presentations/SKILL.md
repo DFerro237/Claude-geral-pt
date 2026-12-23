@@ -1,12 +1,7 @@
 ---
 name: review-presentations
 description: >-
-  Faz o pente fino de padronização em deck PowerPoint pronto (termos, fonte, itálico, posição de
-  título e rodapé, digitação, gramática e links), com registro de erros em planilha e confirmação de
-  cada achado antes de alterar. Acione quando o pedido disser "passa o pente fino", "revisa o padrão
-  desse deck", "confere a formatação", "vê se está tudo padronizado" ou "procura erro de digitação
-  nos slides", mesmo que o deck pareça pronto para envio. Não serve para revisar argumento ou
-  narrativa (create-professional-presentations).
+  Pente fino de padrão em deck PowerPoint pronto (termos, fonte, itálico, posições, digitação, links), com confirmação de cada achado. Acione em "passa o pente fino", "confere a formatação", "vê se está padronizado", "procura erro de digitação nos slides". Não serve para argumento ou narrativa (create-professional-presentations).
 ---
 
 # Revisão de apresentações

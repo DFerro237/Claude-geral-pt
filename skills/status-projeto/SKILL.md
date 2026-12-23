@@ -1,13 +1,7 @@
 ---
 name: status-projeto
 description: >-
-  Constrói ou atualiza o STATUS.md na raiz de um projeto da pasta de projetos (objetivo, situação,
-  vigentes, decisões, pendências, próximo passo), para que outra sessão ou IA retome sem reler tudo.
-  Acione quando o usuário disser "atualiza o status", "onde paramos", "faz o handoff", "deixa anotado
-  para a próxima" ou "vou passar isso para o Codex", e também sem pedido: ao fechar bloco que mude
-  vigente, decisão ou pendência, antes de passar o trabalho e ao abrir projeto complexo sem STATUS.
-  Não serve para registrar aprendizado da sessão (retroalimentacao) nem para organizar as pastas do
-  projeto (estrutura-de-projeto).
+  Cria ou atualiza o STATUS.md do projeto, para outra sessão ou IA retomar sem reler tudo. Acione em "atualiza o status", "onde paramos", "faz o handoff", "deixa anotado para a próxima", e sem pedido ao fechar bloco que mude vigente, decisão ou pendência. Não serve para aprendizado da sessão (retroalimentacao) nem para pastas (estrutura-de-projeto).
 ---
 
 # Status do projeto

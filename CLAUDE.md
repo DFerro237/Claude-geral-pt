@@ -83,7 +83,7 @@ Preciso de você:
 
 ## Git
 
-- Todo projeto local tem git, iniciado com `git init` ao criar o projeto.
+- Git só em projeto com código, ou quando eu pedir. Projeto de documento não leva `git init`: quem protege o trabalho é a versão numerada e o backup no drive.
 - **Só commit quando eu pedir**, salvo regra explícita do projeto.
 - Uma mudança lógica por commit. Mensagem clara do que mudou e por quê.
 - Não faça `push --force` em `main`/`master` sem eu pedir.

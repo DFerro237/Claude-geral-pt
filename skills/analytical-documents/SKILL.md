@@ -1,13 +1,7 @@
 ---
 name: analytical-documents
 description: >-
-  Cria, revisa ou atualiza documento analítico em Word (parecer, memorando, nota técnica, due
-  diligence, análise jurídica ou societária), com citação da fonte e lista de lacunas. Acione quando
-  o pedido disser "faz um parecer sobre", "escreve um memorando", "nota técnica em Word", "relatório
-  de diligência", "escreve isso num documento" ou "preciso de algo por escrito para o time decidir",
-  mesmo sem a palavra Word. Junto com a skill nativa docx, que cuida do QA. Não serve para documento
-  que tem skill própria de formato (pauta, ata de comitê) nem para slides
-  (create-professional-presentations).
+  Cria ou revisa documento analítico em Word (parecer, memorando, nota técnica, due diligence), com fontes citadas e lacunas. Acione em "faz um parecer", "escreve um memorando", "preciso de algo por escrito para o time decidir", mesmo sem a palavra Word. Use com a skill docx. Não serve para pauta, ata nem slides.
 ---
 
 # Documentos analíticos

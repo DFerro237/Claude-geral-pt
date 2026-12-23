@@ -1,6 +1,6 @@
 # Raiz dos projetos
 
-Esta pasta (`~/Projetos`) guarda os projetos locais do usuário e é usada por qualquer IA (Claude, Codex, Gemini). Cada projeto tem a sua pasta, o seu `AGENTS.md` e o seu git. Não crie um repositório git abrangendo todos os projetos.
+Esta pasta (`~/Projetos`) guarda os projetos locais do usuário e é usada por qualquer IA (Claude, Codex, Gemini). Cada projeto tem a sua pasta e o seu `AGENTS.md`. Git só em projeto com código, ou a pedido; nunca um repositório abrangendo todos os projetos.
 
 ## Instruções
 

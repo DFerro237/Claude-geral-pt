@@ -1,13 +1,7 @@
 ---
 name: versoes-e-pastas
 description: >-
-  Aplica o padrão de versões vX.Y (mudança pequena, grande ou nova finalidade, anterior para old),
-  reorganiza com cautela pastas que já existem, inclusive no drive, e escolhe a pasta de período de
-  arquivo recebido pela data-base. Acione sempre que for gravar versão nova de um entregável, mesmo
-  sem pedido explícito, e quando o usuário disser "salva uma versão nova", "faz uma versão para o
-  fulano", "organiza essa pasta", "a pasta está bagunçada" ou "onde salvo esse anexo". Não serve para
-  arquivo cuja convenção de nome o projeto declara à parte nem para criar ou importar a estrutura
-  numerada de um projeto (estrutura-de-projeto).
+  Aplica o padrão de versões vX.Y (anterior para old), reorganiza com cautela pastas existentes e escolhe onde salvar arquivo recebido. Acione sempre que gravar versão nova de entregável, mesmo sem pedido, e em "salva uma versão nova", "a pasta está bagunçada", "onde salvo esse anexo". Não serve para a estrutura numerada (estrutura-de-projeto).
 ---
 
 # Versões e pastas
