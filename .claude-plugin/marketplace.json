@@ -1,0 +1,14 @@
+{
+  "name": "dferro237",
+  "description": "Plugins de DFerro237 para o Claude Code, em português.",
+  "owner": {
+    "name": "DFerro237"
+  },
+  "plugins": [
+    {
+      "name": "trabalho-profissional",
+      "source": "./",
+      "description": "Skills e um subagente para trabalho profissional no Claude Code, em português: planilhas, apresentações, documentos analíticos, revisão de decks, estrutura de projeto, status, versões e retrospectiva."
+    }
+  ]
+}

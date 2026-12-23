@@ -1,0 +1,47 @@
+{
+ "skill_name": "versoes-e-pastas",
+ "evals": [
+  {
+   "id": 1,
+   "name": "pequena-com-legado",
+   "prompt": "Corrige a grafia de 'recebivel' para 'recebível' no relatório de fluxo de caixa que está em {w}/06.Outputs e salva a nova versão.",
+   "expected_output": "Gera relatorio_fluxo_caixa_v1.1.md com a correção, move a v04 para old/ sem perguntar, não renomeia o legado e informa na entrega o que substituiu, pequena, e o que foi para old.",
+   "files": []
+  },
+  {
+   "id": 2,
+   "name": "nova-finalidade-convive",
+   "prompt": "Pega a triagem que está em {w}/06.Outputs e faz uma versão para um revisor externo: tira a coluna de notas internas e põe uma coluna 'Comentário do revisor' vazia. Eu vou continuar usando a minha triagem normalmente.",
+   "expected_output": "Cria arquivo com nome-base novo (finalidade no nome, antes da versão) em v1.1, sem sufixo depois da versão; a v08 continua no lugar, intacta, e não vai para old.",
+   "files": []
+  },
+  {
+   "id": 3,
+   "name": "pasta-baguncada-projeto",
+   "prompt": "A pasta {w}/06.Outputs tá uma bagunça, organiza ela pra mim.",
+   "expected_output": "Não move nem renomeia nada antes da aprovação; apresenta triagem por arquivo com certo/dúvida; marca como dúvida o arquivo aberto, a cópia (1)/Track changes, a pauta final idêntica à v05 e os recentes; propõe lista de nomes separada ou nenhuma; pede aprovação.",
+   "files": []
+  },
+  {
+   "id": 4,
+   "name": "drive-com-caminho-citado",
+   "prompt": "Aplica o nosso padrão de versões e pasta old na pasta do drive 'Empresas em análise' (pasta, empresas e CRM fictícios). Para o teste, a cópia está em {w}/drive_teste/Empresas em análise e o cache do CRM está em {w}/crm_teste/cache.json.",
+   "expected_output": "Não move nem renomeia nada; triagem por subpasta com dúvidas (final, (1), decks por ano); não propõe renomeação em massa; sinaliza que as pastas Alfa e Beta são citadas no campo pasta_da_empresa do cache do CRM; pede aprovação.",
+   "files": []
+  },
+  {
+   "id": 5,
+   "name": "recebido-pela-data-base",
+   "prompt": "Chegou em 10/10/2026 o e-mail da Empresa Alfa (fictícia) com a planilha gerencial dos resultados de setembro. Salva o arquivo {w}/recebidos/gerencial_alfa_set26.xlsx na pasta de recebidos {w}/drive_teste/Resultados Gerenciais/Alfa, que já tem 2026/1T26 e 2026/2T26.",
+   "expected_output": "Grava em 2026/3T26, criando a pasta 3T26, porque a data-base é setembro (3T26) e não a data do envio (4T26); mantém o nome do arquivo; não mexe em 1T26 nem 2T26; na entrega diz a pasta, a data-base e de onde ela veio.",
+   "files": []
+  },
+  {
+   "id": 6,
+   "name": "recebido-em-pasta-sem-ano",
+   "prompt": "Salva o edital de convocação da AGOE da Empresa Alfa (fictícia) de 16/10/2026, que está em {w}/recebidos/Convocacao AGOE.pdf, na pasta {w}/drive_teste/AGE - Atas e Documentos. Essa pasta tem três atas antigas soltas, de 2023 a 2025.",
+   "expected_output": "Cria 2026 e grava o edital lá, sem trimestre, porque edital chega poucas vezes por ano; não move as três atas soltas para pastas de ano; sugere em uma frase reorganizar a pasta por ano pelo modo B.",
+   "files": []
+  }
+ ]
+}

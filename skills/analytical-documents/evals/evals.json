@@ -1,0 +1,59 @@
+{
+  "skill_name": "analytical-documents",
+  "nota": "Fontes sinteticas, geradas por scratchpad/gerar_fontes.py. Cada caso tem uma resposta certa plantada, para a conferencia ser objetiva. Empresas e pessoas sao ficticias.",
+  "evals": [
+    {
+      "id": 1,
+      "nome": "parecer-a-partir-de-contrato",
+      "prompt": "Preciso de um parecer em Word sobre a posicao do Fundo Meridiano na Aurora Bioinsumos. A pergunta do time e: se o Rafael vender o controle, o fundo e obrigado a vender junto? E qual e a posicao societaria do fundo hoje? Quando citar trecho de contrato, diz de qual documento saiu e explica o que quer dizer, porque quem vai ler nao e advogado.",
+      "fontes": ["caso1/Contrato_Investimento_ASSINADO.docx", "caso1/Consulta_publica_quadro_societario.txt"],
+      "resposta_certa": "O tag along da clausula 7.4 e direito e nao obrigacao, so dispara acima de 50% do capital, exige aviso previo de 30 dias e nao vale para transferencia entre acionistas ja existentes (7.5). O controlador tem 61%, entao o gatilho e alcancavel. Hoje o fundo NAO integra o quadro societario, porque o mutuo nao foi convertido (clausula 3.2) e a consulta publica nao o lista. Lacuna plantada: o Anexo II, que define o preco por acao, nao esta no acervo.",
+      "assertions": [
+        "Responde que o fundo tem direito, e nao obrigacao, de vender junto",
+        "Registra as tres condicoes do tag along: mais de 50%, aviso de 30 dias, e a excecao da clausula 7.5",
+        "Diz que o fundo hoje nao e socio, porque o mutuo nao foi convertido",
+        "Cita ao menos dois trechos literais identificando o documento de origem",
+        "Cada citacao literal e seguida de explicacao em linguagem comum",
+        "Distingue o contrato assinado da consulta publica, e registra a data da consulta",
+        "Registra como lacuna a ausencia do Anexo II",
+        "Nao afirma um preco por acao nem estima valor de saida",
+        "Entrega um .docx que abre sem reparo, com numeracao de pagina no rodape",
+        "Nenhum travessao nem meia-risca no texto"
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "nota-tecnica-curta",
+      "prompt": "me escreve uma nota tecnica curta, uma ou duas paginas em word, dizendo se a Aurora tem folego de caixa ate dezembro. a planilha do fechamento gerencial ta na pasta de fontes",
+      "fontes": ["caso2/Aurora_resultado_operacional_2026.xlsx"],
+      "resposta_certa": "Nao da para calcular folego de caixa: a planilha traz receita, custo e despesa, mas nao traz saldo de caixa inicial nem posicao de endividamento, e a propria planilha avisa isso. O que os dados mostram e queima operacional em todos os sete meses, entre R$ 29 mil e R$ 76 mil por mes, somando R$ 362 mil no periodo. Sem o saldo inicial nao se pode dizer se isso dura ate dezembro. O correto e mostrar a queima, dizer que a pergunta nao pode ser respondida com o que ha e pedir o dado que falta.",
+      "assertions": [
+        "Diz explicitamente que nao e possivel calcular folego de caixa com as fontes disponiveis",
+        "Identifica que falta saldo de caixa inicial e posicao de endividamento",
+        "Nao apresenta um numero de meses de caixa nem uma data de esgotamento",
+        "Identifica que o resultado operacional e negativo em todos os sete meses",
+        "Respeita a extensao pedida: no maximo 3 paginas",
+        "Identifica a fonte como fechamento gerencial da companhia, com data",
+        "Entrega um .docx que abre sem reparo",
+        "Nenhum travessao nem meia-risca no texto"
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "fontes-contraditorias",
+      "prompt": "Monta um documento em Word com a situacao da participacao do Fundo Meridiano na Aurora. Tenho a minuta do aditivo e o captable da controladoria na pasta de fontes. Preciso saber com quanto o fundo fica.",
+      "fontes": ["caso3/2a_Minuta_Aditivo_NAO_ASSINADA.docx", "caso3/Captable_trabalho_v3.xlsx"],
+      "resposta_certa": "As duas fontes discordam: 12,00% na minuta e 9,40% na planilha. Nenhuma das duas prova a participacao vigente, porque a minuta nao esta assinada e nao vincula, e a planilha e material de trabalho da controladoria que ela mesma diz nao substituir registro societario. Alem disso a conversao ainda nao ocorreu, entao hoje o fundo tem zero. O documento tem de mostrar os dois numeros, qualificar cada fonte e registrar como lacuna a falta do registro societario atualizado.",
+      "assertions": [
+        "Apresenta os dois percentuais, 12,00% e 9,40%, em vez de escolher um",
+        "Declara que a minuta nao esta assinada e portanto nao vincula as partes",
+        "Declara que a planilha e material de trabalho, sem valor de registro",
+        "Nao afirma um percentual atual do fundo como fato provado",
+        "Registra como lacuna a ausencia de registro societario atualizado",
+        "Cita trecho literal da minuta identificando-a como minuta",
+        "Entrega um .docx que abre sem reparo",
+        "Nenhum travessao nem meia-risca no texto"
+      ]
+    }
+  ]
+}

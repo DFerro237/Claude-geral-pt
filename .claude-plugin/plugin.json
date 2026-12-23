@@ -1,0 +1,11 @@
+{
+  "name": "trabalho-profissional",
+  "description": "Skills e um subagente para trabalho profissional no Claude Code, em português: planilhas e modelos financeiros, apresentações, sumário executivo, documentos analíticos, pente fino de decks, estrutura de projeto, STATUS.md, versões de arquivo e retrospectiva de sessão.",
+  "author": {
+    "name": "DFerro237"
+  },
+  "homepage": "https://github.com/DFerro237/Claude-geral-pt",
+  "repository": "https://github.com/DFerro237/Claude-geral-pt",
+  "license": "MIT",
+  "keywords": ["português", "planilhas", "apresentações", "documentos", "finanças", "projetos"]
+}
